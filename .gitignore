@@ -1,0 +1,28 @@
+# 🔴 高风险敏感文件（绝对禁止上传）
+.env
+User_Profile.txt
+personal_memory.json
+
+# 🟡 本地环境/缓存/临时文件（无需上传）
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+temp/
+output/
+memory_db/
+.trae/
+
+# IDE/编辑器本地配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统缓存文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
